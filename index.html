@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TheDraft.io — Every great business deserves a great website.</title>
+<meta name="description" content="TheDraft.io designs and builds websites, landing pages, and product interfaces for businesses that want to be taken seriously online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+<div class="ambient" aria-hidden="true">
+  <span class="ambient__shape ambient__shape--a" data-depth="0.06"></span>
+  <span class="ambient__shape ambient__shape--b" data-depth="0.1"></span>
+  <span class="ambient__shape ambient__shape--c" data-depth="0.04"></span>
+</div>
+<div class="cursor-glow" id="cursorGlow"></div>
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<div class="stage-indicator" id="stageIndicator" aria-hidden="true">
+  <span class="stage-indicator__num" id="stageNum">01</span>
+  <span class="stage-indicator__line"></span>
+  <span class="stage-indicator__label" id="stageLabel">Opening</span>
+</div>
+
+<nav class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#top" class="nav__mark">TheDraft<span class="nav__dot">.io</span></a>
+    <div class="nav__links" id="navLinks">
+      <a href="#philosophy">Philosophy</a>
+      <a href="#work">Work</a>
+      <a href="#process">Process</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <a href="#brief" class="nav__cta magnetic ripple">Start a project</a>
+    <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#philosophy">Philosophy</a>
+    <a href="#work">Work</a>
+    <a href="#process">Process</a>
+    <a href="#faq">FAQ</a>
+    <a href="#brief" class="mobile-menu__cta">Start a project</a>
+  </div>
+</nav>
+
+<main id="top">
+
+  <!-- ============ 01 OPENING ============ -->
+  <section class="section opening" id="opening">
+    <div class="opening__top">
+      <div class="opening__mark">
+        <span class="opening__title">TheDraft.io</span>
+        <span class="opening__file">FILE 001 — OPENING</span>
+      </div>
+    </div>
+
+    <div class="opening__grid">
+      <div class="opening__headline-col">
+        <h1 class="opening__headline reveal-words">
+          <span class="word">Every</span> <span class="word">great</span> <span class="word">business</span>
+          <span class="word">deserves</span> <span class="word">a</span>
+          <span class="word word--accent">great</span> <span class="word word--accent">website.</span>
+        </h1>
+      </div>
+
+      <div class="opening__browser-col">
+        <div class="browser" id="browserAssembly" aria-hidden="true">
+          <div class="browser__chrome">
+            <div class="browser__dots">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="browser__address">thedraft.io/project</div>
+          </div>
+          <div class="browser__viewport" id="browserViewport">
+            <div class="b-layer b-grid" data-layer="grid"></div>
+            <div class="b-layer b-navbar" data-layer="navbar"></div>
+            <div class="b-layer b-hero" data-layer="hero">
+              <div class="b-hero__line b-hero__line--lg"></div>
+              <div class="b-hero__line b-hero__line--md"></div>
+            </div>
+            <div class="b-layer b-cta" data-layer="cta"></div>
+            <div class="b-layer b-services" data-layer="services">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="b-layer b-portfolio" data-layer="portfolio">
+              <span></span><span></span>
+            </div>
+            <div class="b-layer b-published" data-layer="published">
+              <span class="b-published__check">✓</span>
+              <span class="b-published__text">Published</span>
+            </div>
+          </div>
+        </div>
+        <div class="browser__caption" id="browserCaption">Assembling —</div>
+      </div>
+    </div>
+
+    <div class="opening__bottom">
+      <a href="#brief" class="start-link magnetic ripple">
+        <span>Start your project</span>
+        <span class="start-link__arrow">→</span>
+        <span class="start-link__underline"></span>
+      </a>
+      <div class="opening__scroll-hint">Scroll to explore</div>
+    </div>
+  </section>
+
+  <!-- ============ 02 PHILOSOPHY ============ -->
+  <section class="section philosophy" id="philosophy">
+    <span class="eyebrow">FILE 002 — PHILOSOPHY</span>
+    <div class="philosophy__grid">
+      <p class="philosophy__line reveal-line">Beautiful websites earn attention.</p>
+      <p class="philosophy__line philosophy__line--accent reveal-line">Great websites earn trust.</p>
+      <p class="philosophy__body reveal-fade">
+        Attention is cheap. A striking color, a bold headline, a clever animation — any of it
+        can catch an eye for a moment. Trust is earned differently: through clarity, through
+        speed, through the quiet confidence of a page that knows exactly what it's for. That's
+        the gap between a site that looks good in a screenshot and one that turns a visitor
+        into a client. We build for the second kind.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ 03 FEATURED PROJECT ============ -->
+  <section class="section work" id="work">
+    <span class="eyebrow">FILE 003 — FEATURED PROJECT</span>
+    <h2 class="section-title reveal-fade">Mythora.mlbb</h2>
+
+    <div class="project">
+      <div class="project__frame">
+        <div class="browser browser--project">
+          <div class="browser__chrome">
+            <div class="browser__dots"><span></span><span></span><span></span></div>
+            <div class="browser__address">mythoramlbb.github.io/Mythora.mlbb.</div>
+          </div>
+          <div class="browser__viewport browser__viewport--iframe">
+            <iframe
+              src="https://mythoramlbb.github.io/Mythora.mlbb./"
+              title="Mythora.mlbb live preview"
+              loading="lazy"
+              referrerpolicy="no-referrer"></iframe>
+          </div>
+        </div>
+      </div>
+
+      <div class="project__details">
+        <div class="project__detail">
+          <span class="project__label">Objective</span>
+          <p class="project__text">Give a Mobile Legends: Bang Bang community project a home online — a page that presents the brand clearly and invites visitors to explore further.</p>
+        </div>
+        <div class="project__detail">
+          <span class="project__label">Approach</span>
+          <p class="project__text">Structured the page around clean hierarchy and fast load times, keeping the interface out of the way of the content it's presenting.</p>
+        </div>
+        <div class="project__detail">
+          <span class="project__label">Technology</span>
+          <p class="project__text">Built with HTML, CSS, and JavaScript, hosted on GitHub Pages.</p>
+        </div>
+        <a href="https://mythoramlbb.github.io/Mythora.mlbb./" target="_blank" rel="noopener noreferrer" class="project__link magnetic">
+          View live project <span>→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 04 DESIGN PRINCIPLES ============ -->
+  <section class="section principles" id="principles">
+    <span class="eyebrow">FILE 004 — DESIGN PRINCIPLES</span>
+    <ul class="principles__list">
+      <li class="principles__item reveal-line"><span class="principles__index">01</span>Built for speed.</li>
+      <li class="principles__item reveal-line"><span class="principles__index">02</span>Designed for clarity.</li>
+      <li class="principles__item reveal-line"><span class="principles__index">03</span>Mobile-first.</li>
+      <li class="principles__item reveal-line"><span class="principles__index">04</span>SEO-ready.</li>
+      <li class="principles__item reveal-line"><span class="principles__index">05</span>Conversion-focused.</li>
+      <li class="principles__item reveal-line"><span class="principles__index">06</span>Clean code.</li>
+      <li class="principles__item reveal-line"><span class="principles__index">07</span>Personal collaboration.</li>
+    </ul>
+  </section>
+
+  <!-- ============ 05 PROCESS ============ -->
+  <section class="section process" id="process">
+    <span class="eyebrow">FILE 005 — PROCESS</span>
+    <div class="process__list">
+      <div class="process__step" data-stage="01" data-label="Idea">
+        <span class="process__num">01</span>
+        <h3 class="process__name">Idea</h3>
+        <p class="process__desc">We talk through what the site needs to do, who it's for, and what success looks like.</p>
+      </div>
+      <div class="process__connector" aria-hidden="true"></div>
+      <div class="process__step" data-stage="02" data-label="Wireframe">
+        <span class="process__num">02</span>
+        <h3 class="process__name">Wireframe</h3>
+        <p class="process__desc">Structure before style — laying out hierarchy, flow, and content before a single pixel is styled.</p>
+      </div>
+      <div class="process__connector" aria-hidden="true"></div>
+      <div class="process__step" data-stage="03" data-label="Design">
+        <span class="process__num">03</span>
+        <h3 class="process__name">Design</h3>
+        <p class="process__desc">Typography, color, spacing, and detail — the visual language that makes the site unmistakably yours.</p>
+      </div>
+      <div class="process__connector" aria-hidden="true"></div>
+      <div class="process__step" data-stage="04" data-label="Development">
+        <span class="process__num">04</span>
+        <h3 class="process__name">Development</h3>
+        <p class="process__desc">Clean, fast, hand-written code — built to perform on every device, not just the one on our desk.</p>
+      </div>
+      <div class="process__connector" aria-hidden="true"></div>
+      <div class="process__step" data-stage="05" data-label="Launch">
+        <span class="process__num">05</span>
+        <h3 class="process__name">Launch</h3>
+        <p class="process__desc">Tested, polished, and shipped — with a walkthrough so you know exactly how everything works.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 06 FAQ ============ -->
+  <section class="section faq" id="faq">
+    <span class="eyebrow">FILE 006 — FAQ</span>
+    <div class="faq__list">
+      <div class="faq__item">
+        <button class="faq__question" aria-expanded="false">
+          <span>How long does a project take?</span>
+          <span class="faq__toggle">+</span>
+        </button>
+        <div class="faq__answer">
+          <p>Most landing pages take 1–2 weeks. Full websites typically run 3–5 weeks depending on scope, content readiness, and revisions. You'll get a clear timeline before we start.</p>
+        </div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__question" aria-expanded="false">
+          <span>What's included in a project?</span>
+          <span class="faq__toggle">+</span>
+        </button>
+        <div class="faq__answer">
+          <p>Strategy, wireframes, design, development, mobile responsiveness, basic SEO setup, and a walkthrough of your finished site. Ongoing support is available separately.</p>
+        </div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__question" aria-expanded="false">
+          <span>Do you work with existing brands?</span>
+          <span class="faq__toggle">+</span>
+        </button>
+        <div class="faq__answer">
+          <p>Yes. Whether it's a full redesign or a fresh build within existing brand guidelines, we adapt our process to fit what you already have.</p>
+        </div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__question" aria-expanded="false">
+          <span>How do we get started?</span>
+          <span class="faq__toggle">+</span>
+        </button>
+        <div class="faq__answer">
+          <p>Fill out the project brief below or message us directly on Instagram. We'll reply with next steps and a short discovery call to confirm scope.</p>
+        </div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__question" aria-expanded="false">
+          <span>What does it cost?</span>
+          <span class="faq__toggle">+</span>
+        </button>
+        <div class="faq__answer">
+          <p>Pricing depends on scope — a single landing page and a multi-page website are priced very differently. Share your budget range in the brief and we'll tell you what's realistic.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 07 PROJECT BRIEF FORM ============ -->
+  <section class="section brief" id="brief">
+    <span class="eyebrow">FILE 007 — PROJECT BRIEF</span>
+    <div class="brief__grid">
+      <div class="brief__intro">
+        <h2 class="brief__title reveal-fade">Tell us what<br>you're building.</h2>
+        <p class="brief__sub">Fill this out and we'll prepare an email with everything ready to send — plus a direct line to us on Instagram.</p>
+      </div>
+
+      <form class="brief__form" id="briefForm" novalidate>
+        <div class="field field--float">
+          <input type="text" id="fName" name="name" autocomplete="name" maxlength="100" placeholder=" " required>
+          <label for="fName">Name</label>
+          <span class="field__error" id="err-fName"></span>
+        </div>
+
+        <div class="field field--float">
+          <input type="email" id="fEmail" name="email" autocomplete="email" maxlength="150" placeholder=" " required>
+          <label for="fEmail">Business email</label>
+          <span class="field__error" id="err-fEmail"></span>
+        </div>
+
+        <div class="field field--float">
+          <input type="tel" id="fPhone" name="phone" autocomplete="tel" maxlength="30" placeholder=" " required>
+          <label for="fPhone">Phone</label>
+          <span class="field__error" id="err-fPhone"></span>
+        </div>
+
+        <div class="field">
+          <label for="fService">Service</label>
+          <select id="fService" name="service" required>
+            <option value="" disabled selected>Select a service</option>
+            <option value="Web Development">Web Development</option>
+            <option value="Landing Page">Landing Page</option>
+            <option value="UI/UX Design">UI/UX Design</option>
+            <option value="Website Redesign">Website Redesign</option>
+          </select>
+          <span class="field__error" id="err-fService"></span>
+        </div>
+
+        <div class="field">
+          <label for="fBudget">Budget</label>
+          <select id="fBudget" name="budget" required>
+            <option value="" disabled selected>Select a range</option>
+            <option value="Under $500">Under $500</option>
+            <option value="$500 – $1,500">$500 – $1,500</option>
+            <option value="$1,500 – $3,000">$1,500 – $3,000</option>
+            <option value="$3,000+">$3,000+</option>
+          </select>
+          <span class="field__error" id="err-fBudget"></span>
+        </div>
+
+        <div class="field field--wide">
+          <label for="fDetails">Project details</label>
+          <textarea id="fDetails" name="details" rows="4" maxlength="1000" required placeholder="What are you building, and what does success look like?"></textarea>
+          <span class="field__error" id="err-fDetails"></span>
+        </div>
+
+        <div class="field field--wide brief__submit-row">
+          <button type="submit" class="brief__submit magnetic ripple" id="briefSubmit" disabled>
+            <span>Send project brief</span>
+            <span class="start-link__arrow">→</span>
+          </button>
+          <span class="brief__status" id="briefStatus" role="status" aria-live="polite">
+            <span class="brief__status-icon" id="briefStatusIcon"></span>
+            <span class="brief__status-text" id="briefStatusText"></span>
+          </span>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ 08 FINAL CTA ============ -->
+  <section class="section final-cta" id="final-cta">
+    <span class="eyebrow">FILE 008 — FINAL CTA</span>
+    <h2 class="final-cta__headline reveal-words">
+      <span class="word">Let's</span> <span class="word">draft</span> <span class="word">something</span>
+      <span class="word word--accent">worth</span> <span class="word word--accent">launching.</span>
+    </h2>
+    <div class="final-cta__actions">
+      <a href="#brief" class="start-link magnetic ripple">
+        <span>Start your project</span>
+        <span class="start-link__arrow">→</span>
+        <span class="start-link__underline"></span>
+      </a>
+      <a href="https://www.instagram.com/the_draft.io" target="_blank" rel="noopener noreferrer" class="final-cta__ig">@the_draft.io on Instagram</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="footer__inner">
+    <span class="footer__mark">TheDraft.io</span>
+    <div class="footer__links">
+      <a href="https://www.instagram.com/the_draft.io" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="mailto:thedarft.io@gmail.com">thedarft.io@gmail.com</a>
+    </div>
+    <span class="footer__meta">© 2026 — Web Development · Landing Pages · UI/UX Design · Redesign</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
